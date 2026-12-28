@@ -1,0 +1,17 @@
+{
+  "name": "agy-sql-architect",
+  "displayName": "AGY SQL Architect",
+  "description": "Relational schema design, EXPLAIN ANALYZE query tuning, and zero-downtime SQL migrations for Antigravity.",
+  "version": "1.0.0",
+  "author": {
+    "name": "heavyless",
+    "url": "https://github.com/heavyless"
+  },
+  "repository": "https://github.com/heavyless/agy-sql-architect-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Design a normalized PostgreSQL schema with proper indexes for this domain",
+    "Analyze this slow SQL query plan and recommend composite indexes",
+    "Rewrite this schema migration so it runs with zero downtime"
+  ]
+}
